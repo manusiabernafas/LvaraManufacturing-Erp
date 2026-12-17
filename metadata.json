@@ -1,0 +1,6 @@
+{
+  "name": "LvaraERPmanufacturing",
+  "description": "Aplikasi ERP Manufaktur & Produksi berbasis PWA dengan AI Work Order Assistant, Analitik OEE, dan Export PDF/Excel berkop surat kustom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

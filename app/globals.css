@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-pixel: var(--font-pixelify);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-jetbrains);
+  --color-hero-grid: #F8F7F4;
+  --color-section-copper: #B45309;
+  --color-copper-dark: #92400E;
+  --color-card-cream: #FEF3C7;
+  --color-accent-brass: #FBBF24;
+  --color-iron: #1C1917;
+  --color-ink-primary: #1C1917;
+  --color-ink-secondary: #57534E;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #F8F7F4;
+  color: #1C1917;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+.bg-hero-grid {
+  background-color: #F8F7F4;
+  background-image:
+    linear-gradient(to right, rgba(28, 25, 23, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(28, 25, 23, 0.04) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.font-pixel {
+  font-family: var(--font-pixelify), monospace;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pixel-shadow {
+  box-shadow: 4px 4px 0px #1C1917;
+}
+
+.pixel-shadow-copper {
+  box-shadow: 4px 4px 0px #92400E;
+}
+
+.pixel-shadow-sm {
+  box-shadow: 2px 2px 0px #1C1917;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
