@@ -21,7 +21,8 @@ export type AppTab =
   | 'bom'
   | 'qc-downtime'
   | 'kop-logo'
-  | 'user-audit';
+  | 'user-audit'
+  | 'tampilan-asset';
 
 export interface UserAccount {
   id: string;

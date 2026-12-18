@@ -37,6 +37,7 @@ import { BomModule } from './BomModule';
 import { QcDowntimeModule } from './QcDowntimeModule';
 import { KopSuratModule } from './KopSuratModule';
 import { UserAuditModule } from './UserAuditModule';
+import { TampilanAssetModule } from './TampilanAssetModule';
 
 const emptySubscribe = () => () => {};
 
@@ -647,6 +648,16 @@ function LvaraErpClient() {
                 onResetDemoData={handleResetDemoData}
               />
             )}
+
+            {activeTab === 'tampilan-asset' && (
+              <TampilanAssetModule
+                state={state}
+                currentUser={currentUser}
+                onNavigateTab={setActiveTab}
+                onExportExcel={handleExportExcel}
+                onExportPdf={handleExportPdf}
+              />
+            )}
           </motion.div>
         </AnimatePresence>
       </main>
@@ -681,6 +692,13 @@ function LvaraErpClient() {
               className="hover:text-[#B45309] font-medium cursor-pointer"
             >
               Kop & Logo
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab('tampilan-asset')}
+              className="hover:text-[#B45309] font-medium cursor-pointer"
+            >
+              Tampilan Asset
             </button>
           </div>
         </div>

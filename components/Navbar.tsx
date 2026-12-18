@@ -35,6 +35,7 @@ const NAV_ITEMS: { id: AppTab; label: string }[] = [
   { id: 'qc-downtime', label: 'QC & Mesin' },
   { id: 'kop-logo', label: 'Kop & Logo' },
   { id: 'user-audit', label: 'User & Audit' },
+  { id: 'tampilan-asset', label: 'Tampilan Asset' },
 ];
 
 export function Navbar({
@@ -86,7 +87,7 @@ export function Navbar({
                   key={item.id}
                   type="button"
                   onClick={() => onSelectTab(item.id)}
-                  className={`px-3 py-1.5 text-sm font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                  className={`px-2.5 py-1.5 text-[13px] font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                     isActive
                       ? 'bg-[#B45309] text-white'
                       : 'text-[#57534E] hover:text-[#1C1917] hover:bg-[#FEF3C7]'
